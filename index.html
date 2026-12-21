@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy - Electricity Tycoon</title>
     <style>
+        .todo { background: #fff3cd; padding: 0 4px; border-radius: 3px; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
@@ -92,116 +93,134 @@
             <a href="delete-account.html">Delete Account / Hesap Silme</a>
         </div>
         <div class="card">
-            <h1>Privacy Policy / Gizlilik Politikası</h1>
-            <p class="last-updated">Last updated / Son güncelleme: April 22, 2026</p>
+            <h1>Privacy Policy / Gizlilik Politikası ve Aydınlatma Metni</h1>
+            <p class="last-updated">Last updated / Son güncelleme: December 21, 2026 / 21 Aralık 2026</p>
 
-            <p><strong>Electricity Tycoon</strong> is developed by <strong>Muniverse Studio</strong>. This policy explains what data we collect, how it is used, and how it is protected.</p>
-            <p><strong>Electricity Tycoon</strong>, <strong>Muniverse Studio</strong> tarafından geliştirilmektedir. Bu politika hangi verilerin toplandığını, nasıl kullanıldığını ve nasıl korunduğunu açıklar.</p>
+            <p>This notice is provided under the Turkish Personal Data Protection Law No. 6698 (KVKK) and, for players in the EU/EEA and UK, the General Data Protection Regulation (GDPR). It explains what data <strong>Electricity Tycoon</strong> processes, why, on what legal basis, where it is sent and what your rights are.</p>
+            <p>Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10. maddesi uyarınca aydınlatma metni olarak; AB/AEA ve Birleşik Krallık'taki oyuncular için ayrıca Genel Veri Koruma Tüzüğü (GDPR) kapsamında hazırlanmıştır. <strong>Electricity Tycoon</strong>'un hangi verileri, hangi amaçla, hangi hukuki sebebe dayanarak işlediğini, kimlere aktardığını ve haklarınızı açıklar.</p>
 
-            <!-- ── 1. Data Collected ── -->
-            <h2>1. Data Collected / Toplanan Veriler</h2>
+            <!-- ── 1. Data Controller ── -->
+            <h2>1. Data Controller / Veri Sorumlusu</h2>
+            <ul>
+                <li><strong>Mustafa Salih ATEŞ</strong> (Muniverse Studio)</li>
+                <li>Address / Adres: Osmangazi Mahallesi, Olimpiyat Sokak, 200 Evler 15. Blok No: 5 Daire: 9, 60300 Turhal / Tokat, Türkiye</li>
+                <li>Tax office / Vergi dairesi: Turhal Vergi Dairesi</li>
+                <li>Email / E-posta: <a href="mailto:muniversestudio@gmail.com">muniversestudio@gmail.com</a></li>
+            </ul>
+
+            <!-- ── 2. Data We Process ── -->
+            <h2>2. Data We Process / İşlenen Veriler</h2>
             <table>
                 <tr>
                     <th>Data / Veri</th>
                     <th>Purpose / Amaç</th>
-                    <th>Service / Servis</th>
+                    <th>Legal basis / Hukuki sebep</th>
                 </tr>
                 <tr>
-                    <td>Anonymous device ID</td>
-                    <td>Cloud save &amp; progress sync</td>
-                    <td>Firebase Authentication</td>
+                    <td>Anonymous account ID and install ID<br>Anonim hesap kimliği ve kurulum kimliği</td>
+                    <td>Keeping your progress, restoring purchases, support requests<br>İlerlemenin saklanması, satın almaların geri yüklenmesi, destek talepleri</td>
+                    <td>Performance of contract — KVKK 5/2-c, GDPR 6(1)(b)<br>Sözleşmenin ifası</td>
                 </tr>
                 <tr>
-                    <td>Google account info (optional)</td>
-                    <td>Cross-device save sync</td>
-                    <td>Firebase Authentication</td>
+                    <td>Google account email, name and profile photo URL (only if you sign in with Google)<br>Google hesabı e-postası, adı ve profil fotoğrafı adresi (yalnız Google ile giriş yaparsanız)</td>
+                    <td>Cross-device cloud save, account recovery, finding your account for support and deletion requests<br>Cihazlar arası bulut kaydı, hesap kurtarma, destek ve silme taleplerinde hesabın bulunması</td>
+                    <td>Performance of contract — KVKK 5/2-c, GDPR 6(1)(b)<br>Sözleşmenin ifası</td>
                 </tr>
                 <tr>
-                    <td>Game progress data</td>
-                    <td>Cloud save backup</td>
-                    <td>Firebase Firestore</td>
+                    <td>Game save: progress, play time, app version, device browser string (user agent)<br>Oyun kaydı: ilerleme, oynama süresi, uygulama sürümü, cihaz tarayıcı bilgisi (user agent)</td>
+                    <td>Cloud backup and choosing the newest save between devices<br>Bulut yedeği ve cihazlar arasında en yeni kaydın seçilmesi</td>
+                    <td>Performance of contract — KVKK 5/2-c, GDPR 6(1)(b)<br>Sözleşmenin ifası</td>
                 </tr>
                 <tr>
-                    <td>Anonymous gameplay events</td>
-                    <td>Game balance &amp; improvement</td>
-                    <td>Firebase Analytics</td>
+                    <td>Purchase record: product, purchase token, date, platform. We never see your payment card details — Google Play handles payment.<br>Satın alma kaydı: ürün, satın alma belirteci, tarih, platform. Ödeme kartı bilgilerinizi hiçbir zaman görmeyiz — ödemeyi Google Play alır.</td>
+                    <td>Granting and restoring premium items, refund and fraud checks. Before an item is granted, the purchase token is sent to our server function (Google Cloud Functions, Belgium) only to ask Google Play whether the purchase is real.<br>Premium öğelerin verilmesi ve geri yüklenmesi, iade ve kötüye kullanım kontrolü. Öğe verilmeden önce satın alma belirteci, yalnız satın almanın gerçek olup olmadığını Google Play'e sormak için sunucu fonksiyonumuza (Google Cloud Functions, Belçika) gönderilir.</td>
+                    <td>Performance of contract and legal obligation — KVKK 5/2-c, 5/2-ç, GDPR 6(1)(b), 6(1)(c)<br>Sözleşmenin ifası ve hukuki yükümlülük</td>
                 </tr>
                 <tr>
-                    <td>Ad interaction data</td>
-                    <td>Ad delivery &amp; frequency</td>
-                    <td>Google AdMob</td>
+                    <td>Device clock check (install ID + device time)<br>Cihaz saati kontrolü (kurulum kimliği + cihaz saati)</td>
+                    <td>Preventing time-manipulation cheats in offline earnings<br>Çevrimdışı kazançta saat oynatma hilesinin önlenmesi</td>
+                    <td>Legitimate interest — KVKK 5/2-f, GDPR 6(1)(f)<br>Meşru menfaat</td>
+                </tr>
+                <tr>
+                    <td>Gameplay events, device model, OS, language, app version, approximate location (country/city derived from IP by Google)<br>Oyun içi olaylar, cihaz modeli, işletim sistemi, dil, uygulama sürümü, yaklaşık konum (IP'den Google tarafından çıkarılan ülke/şehir)</td>
+                    <td>Measuring game balance, finding bugs, understanding which countries play<br>Oyun dengesinin ölçülmesi, hataların bulunması, hangi ülkelerde oynandığının anlaşılması</td>
+                    <td>Legitimate interest — KVKK 5/2-f, GDPR 6(1)(f)<br>Meşru menfaat</td>
+                </tr>
+                <tr>
+                    <td>Advertising ID, IP address, device info, ad interactions<br>Reklam kimliği, IP adresi, cihaz bilgisi, reklam etkileşimleri</td>
+                    <td>Showing ads, limiting how often they appear, ad fraud prevention<br>Reklam gösterimi, gösterim sıklığının sınırlanması, reklam sahtekârlığının önlenmesi</td>
+                    <td>Personalised ads: consent — KVKK 5/1, GDPR 6(1)(a). Non-personalised ads: legitimate interest — KVKK 5/2-f, GDPR 6(1)(f)<br>Kişiselleştirilmiş reklam: açık rıza. Kişiselleştirilmemiş reklam: meşru menfaat</td>
                 </tr>
             </table>
+            <p>Data is collected automatically by the app and the Google services listed below while you play. Daily reminders are scheduled on your device and are not sent through a server.</p>
+            <p>Veriler, oyunu oynarken uygulama ve aşağıdaki Google hizmetleri aracılığıyla otomatik yollarla toplanır. Günlük hatırlatmalar cihazınızda kurulur, bir sunucu üzerinden gönderilmez.</p>
 
-            <!-- ── 2. Advertising ── -->
-            <h2>2. Advertising / Reklamlar</h2>
-            <p>Our app uses <strong>Google AdMob</strong> to display ads. AdMob may collect and use data to serve personalized or non-personalized ads depending on your consent settings.</p>
-            <p>Uygulamamız reklam göstermek için <strong>Google AdMob</strong> kullanır. AdMob, onay ayarlarınıza bağlı olarak kişiselleştirilmiş veya kişiselleştirilmemiş reklam sunmak için veri toplayabilir.</p>
+            <!-- ── 3. Advertising ── -->
+            <h2>3. Advertising / Reklamlar</h2>
+            <p>The app uses <strong>Google AdMob</strong>. Whether ads are personalised depends on your consent; you can change your choice at any time in Settings → Privacy choices (where available) or in your device's ad settings (Android: Settings → Google → Ads).</p>
+            <p>Uygulama <strong>Google AdMob</strong> kullanır. Reklamların kişiselleştirilip kişiselleştirilmeyeceği onayınıza bağlıdır; tercihinizi dilediğiniz zaman Ayarlar → Gizlilik seçenekleri'nden (gösterildiği bölgelerde) ya da cihazınızın reklam ayarlarından (Android: Ayarlar → Google → Reklamlar) değiştirebilirsiniz.</p>
+            <p>Players in Türkiye make this choice in Settings → Privacy choices. Until you allow it, ads are not personalised, and refusing changes nothing else in the game.</p>
+            <p>Türkiye'deki oyuncular bu seçimi Ayarlar → Gizlilik seçenekleri'nden yapar. İzin verene kadar reklamlar kişiselleştirilmez; reddetmek oyunda başka hiçbir şeyi değiştirmez.</p>
             <div class="info-box">
-                AdMob may collect: device identifiers, IP address, app usage data, and ad interaction data.<br>
                 <strong>Publisher ID:</strong> pub-7147714567185604<br>
                 <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy →</a> &nbsp;|&nbsp;
                 <a href="https://support.google.com/admob/answer/6128543" target="_blank">AdMob Data Usage →</a>
             </div>
-            <p>Players who purchase the <strong>"VIP Pass" (no_ads)</strong> in-app item will not see rewarded or interstitial ads.</p>
-            <p><strong>"VIP Pass" (reklamsız)</strong> oyun içi öğesini satın alan oyuncular ödüllü veya geçiş reklamları görmez.</p>
+            <p>Players who purchase the <strong>"VIP Pass"</strong> do not see rewarded or interstitial ads.</p>
+            <p><strong>"VIP Pass"</strong> satın alan oyuncular ödüllü veya geçiş reklamları görmez.</p>
 
-            <!-- ── 3. Analytics ── -->
-            <h2>3. Analytics / Analitik</h2>
-            <p>We collect anonymous gameplay events to improve game balance. These events do <strong>not</strong> contain personal information:</p>
+            <!-- ── 4. Recipients & Transfers Abroad ── -->
+            <h2>4. Recipients and Transfers Abroad / Aktarılan Taraflar ve Yurt Dışına Aktarım</h2>
+            <p>We use the following service providers, all operated by Google. Their servers are located outside Türkiye (mainly in the USA and the EU), so your data is transferred abroad.</p>
+            <p>Aşağıdaki hizmet sağlayıcıları kullanıyoruz; hepsi Google tarafından işletilir. Sunucuları Türkiye dışında (ağırlıkla ABD ve AB'de) bulunduğundan verileriniz yurt dışına aktarılır.</p>
             <ul>
-                <li>Chapter progression milestones</li>
-                <li>Equipment &amp; upgrade purchases</li>
-                <li>Ad watched events (type only, no personal data)</li>
-                <li>Daily game snapshots (economy stats, anonymous)</li>
+                <li><strong>Firebase Authentication, Firestore, Remote Config</strong> — sign-in, cloud save, game settings / giriş, bulut kaydı, oyun ayarları (<a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy</a>)</li>
+                <li><strong>Google Cloud Functions</strong> (Belgium, EU) — purchase verification / satın alma doğrulama</li>
+<li><strong>Google Analytics for Firebase</strong> — gameplay statistics / oyun istatistikleri</li>
+                <li><strong>Google AdMob</strong> — advertising / reklam</li>
+                <li><strong>Google Play</strong> — payment, purchase verification, in-app review / ödeme, satın alma doğrulama, uygulama içi değerlendirme</li>
+            </ul>
+            <p>Transfer basis: Google's data processing terms for Firebase and Google Cloud, and Google's own terms for Google Analytics and AdMob. For EU/EEA players, these terms include the EU Standard Contractual Clauses and the EU–US Data Privacy Framework. For Türkiye, a standard contract under Article 9 of KVKK has not yet been signed with Google. We are working to sign one for Firebase and Google Cloud and will update this page with its date once it is notified to the Personal Data Protection Authority. Google does not currently offer such a contract for Google Analytics and AdMob.</p>
+<p>Aktarım dayanağı: Firebase ve Google Cloud için Google'ın veri işleme şartları; Google Analytics ve AdMob için Google'ın kendi şartları. AB/AEA'daki oyuncular için bu şartlar AB Standart Sözleşme Hükümlerini ve AB–ABD Veri Gizliliği Çerçevesi'ni içerir. Türkiye için Google ile KVKK md.9 kapsamında standart sözleşme henüz imzalanmadı. Firebase ve Google Cloud için imzalanması üzerinde çalışıyoruz; Kişisel Verileri Koruma Kurumu'na bildirildiğinde bu sayfaya tarihiyle ekleyeceğiz. Google Analytics ve AdMob için Google şu an böyle bir sözleşme sunmuyor.</p>
+            <p>Your data may also be shared with public authorities when required by law. We do <strong>not</strong> sell personal data.</p>
+            <p>Verileriniz, kanunen zorunlu olduğunda yetkili kamu kurumlarıyla da paylaşılabilir. Kişisel verileri <strong>satmıyoruz</strong>.</p>
+
+            <!-- ── 5. Retention ── -->
+            <h2>5. Retention / Saklama Süresi</h2>
+            <ul>
+                <li>Account, profile and cloud save: until you delete your account / Hesap, profil ve bulut kaydı: hesabınızı silene kadar</li>
+                <li>Purchase records: 10 years from the end of the year of purchase, as required by the Turkish Tax Procedure Law (art. 253) and Commercial Code (art. 82) / Satın alma kayıtları: satın almanın yapıldığı yılın sonundan itibaren 10 yıl (Vergi Usul Kanunu m.253 ve Türk Ticaret Kanunu m.82)</li>
+                <li>Analytics: Google Analytics deletes event-level data after 2 months and user-level data after 14 months / Analitik: Google Analytics olay düzeyindeki veriyi 2 ay, kullanıcı düzeyindeki veriyi 14 ay sonra siler</li>
+            </ul>
+            <p>You can delete your account and all associated data at any time:</p>
+            <p>Hesabınızı ve ona bağlı tüm verileri dilediğiniz zaman silebilirsiniz:</p>
+            <ul>
+                <li><strong>In-app / Uygulama içi:</strong> Settings → Delete My Account / Ayarlar → Hesabımı Sil</li>
+                <li><strong>Web:</strong> <a href="delete-account.html">Account Deletion Page / Hesap Silme Sayfası</a></li>
+                <li><strong>Email / E-posta:</strong> <a href="mailto:muniversestudio@gmail.com">muniversestudio@gmail.com</a></li>
             </ul>
 
-            <!-- ── 4. Third-Party Services ── -->
-            <h2>4. Third-Party Services / Üçüncü Taraf Hizmetleri</h2>
-            <ul>
-                <li><strong>Firebase Authentication</strong> — anonymous &amp; Google sign-in (<a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy</a>)</li>
-                <li><strong>Firebase Firestore</strong> — cloud save storage</li>
-                <li><strong>Firebase Analytics</strong> — anonymous gameplay analytics</li>
-                <li><strong>Google AdMob</strong> — in-app advertising (<a href="https://policies.google.com/privacy" target="_blank">Google Privacy</a>)</li>
-            </ul>
-            <p>We do <strong>not</strong> sell user data to third parties.</p>
-            <p>Kullanıcı verilerini üçüncü taraflara <strong>satmıyoruz</strong>.</p>
+            <!-- ── 6. Your Rights ── -->
+            <h2>6. Your Rights / Haklarınız</h2>
+            <p>Under Article 11 of KVKK you have the right to: learn whether your data is processed and request information about it; learn the purpose of processing and whether it is used accordingly; know the third parties in Türkiye or abroad to whom it is transferred; request correction of incomplete or inaccurate data; request deletion or destruction; request that third parties be notified of correction or deletion; object to a result against you arising solely from automated analysis; and claim compensation for damage caused by unlawful processing. EU/EEA and UK players additionally have the rights of access, portability, restriction, objection and withdrawal of consent under GDPR, and may complain to their local supervisory authority.</p>
+            <p>KVKK'nın 11. maddesi uyarınca; kişisel verilerinizin işlenip işlenmediğini öğrenme, işlenmişse bilgi talep etme, işlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme, yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme, eksik veya yanlış işlenmişse düzeltilmesini isteme, silinmesini veya yok edilmesini isteme, bu işlemlerin aktarıldığı üçüncü kişilere bildirilmesini isteme, münhasıran otomatik sistemlerle analiz edilmesi sonucu aleyhinize bir sonuç çıkmasına itiraz etme ve kanuna aykırı işleme nedeniyle zarara uğramanız hâlinde zararın giderilmesini talep etme haklarına sahipsiniz.</p>
+            <p>You can send a request in writing to the address above, by e-mail to <a href="mailto:muniversestudio@gmail.com">muniversestudio@gmail.com</a> from the e-mail address registered in the game (the Google account you signed in with), or with a secure electronic or mobile signature. Anonymous players can include the Install ID shown in Settings. We answer within 30 days, free of charge. If you are not satisfied, you may complain to the Personal Data Protection Authority (KVKK Kurumu).</p>
+            <p>Başvurunuzu yukarıdaki adrese yazılı olarak, oyunda kayıtlı e-posta adresinizden (giriş yaptığınız Google hesabı) <a href="mailto:muniversestudio@gmail.com">muniversestudio@gmail.com</a> adresine e-postayla ya da güvenli elektronik veya mobil imzayla iletebilirsiniz. Anonim oyuncular Ayarlar'da görünen kurulum kimliğini (Install ID) ekleyebilir. Başvurular en geç 30 gün içinde ücretsiz yanıtlanır. Yanıttan memnun kalmazsanız Kişisel Verileri Koruma Kurulu'na şikâyette bulunabilirsiniz.</p>
 
-            <!-- ── 5. Children ── -->
-            <h2>5. Children's Privacy / Çocukların Gizliliği</h2>
-            <p>The app is rated for ages 13 and above. We do not knowingly collect personal data from children under 13. The anonymous authentication system does not require personal information.</p>
+            <!-- ── 7. Children ── -->
+            <h2>7. Children / Çocuklar</h2>
+            <p>The game is intended for players aged 13 and above. We do not knowingly collect personal data from children under 13. Anonymous play requires no personal information.</p>
+            <p>Oyun 13 yaş ve üzeri oyuncular içindir. 13 yaşından küçük çocuklardan bilerek kişisel veri toplamayız. Anonim oyun hiçbir kişisel bilgi gerektirmez.</p>
 
-            <!-- ── 6. Data Security ── -->
-            <h2>6. Data Security / Veri Güvenliği</h2>
-            <p>All data transmitted between the app and Firebase servers is encrypted via HTTPS/TLS. Local game data stored on the device is not accessible to other apps.</p>
-
-            <!-- ── 7. Data Retention ── -->
-            <h2>7. Data Retention / Veri Saklama</h2>
-            <p>Your data is retained as long as your account exists. You can delete your account and all associated data at any time:</p>
-            <ul>
-                <li><strong>In-app:</strong> Settings → Delete My Account</li>
-                <li><strong>Web:</strong> <a href="delete-account.html">Account Deletion Page</a></li>
-                <li><strong>Email:</strong> <a href="mailto:muniversestudio@gmail.com">muniversestudio@gmail.com</a></li>
-            </ul>
-
-            <!-- ── 8. Your Rights ── -->
-            <h2>8. Your Rights / Haklarınız</h2>
-            <ul>
-                <li>Request deletion of your account and all associated data</li>
-                <li>Use the app without a Google account (anonymous mode)</li>
-                <li>Opt out of personalized ads (GDPR / consent prompt on first launch)</li>
-            </ul>
+            <!-- ── 8. Security ── -->
+            <h2>8. Security / Veri Güvenliği</h2>
+            <p>All data sent between the app and Google servers is encrypted (HTTPS/TLS). Access to stored data is restricted by server-side security rules; each player can read and write only their own data.</p>
+            <p>Uygulama ile Google sunucuları arasındaki tüm veriler şifrelenerek (HTTPS/TLS) iletilir. Saklanan verilere erişim sunucu tarafı güvenlik kurallarıyla sınırlıdır; her oyuncu yalnız kendi verisini okuyup yazabilir.</p>
 
             <!-- ── 9. Changes ── -->
             <h2>9. Changes / Değişiklikler</h2>
-            <p>We may update this privacy policy from time to time. Changes will be published on this page. Continued use of the app constitutes acceptance of the updated policy.</p>
-
-            <!-- ── 10. Contact ── -->
-            <h2>10. Contact / İletişim</h2>
-            <ul>
-                <li>Email: <a href="mailto:muniversestudio@gmail.com">muniversestudio@gmail.com</a></li>
-                <li>Developer: Muniverse Studio</li>
-            </ul>
+            <p>We will update this notice when the data we process changes and publish the new version on this page with a new date.</p>
+            <p>İşlediğimiz veriler değiştiğinde bu metni güncelleriz; yeni sürüm bu sayfada yeni tarihle yayınlanır.</p>
         </div>
     </div>
 </body>
